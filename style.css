@@ -1,0 +1,63 @@
+/* ============================================================
+   style.css — one possible solution
+   Uses only what we covered in class: type, class, id and
+   pseudo-class selectors, colours, text, fonts and margins.
+   ============================================================ */
+
+/* Fonts: @import must be the first rule in the file */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+/* Type selector — the whole page */
+body {
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  color: rgb(40, 40, 40);
+  background-color: #f7f7f2;
+  margin: 40px 15%;              /* top & bottom 40px, left & right 15% */
+}
+
+/* Type selectors — headings */
+h1 {
+  text-align: center;
+  color: #0b4f5c;
+  font-size: 44px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+h2 {
+  color: #0066cc;
+  border-bottom: 2px solid #0066cc;
+  padding-bottom: 6px;
+  margin-top: 40px;
+}
+
+/* Class selector — any element with class="highlight" */
+.highlight {
+  font-size: 22px;
+  color: #e34c26;
+}
+
+/* Id selector — the one element with id="photo" */
+#photo {
+  margin: 10px 0;
+}
+
+/* Pseudo-class selectors — links, in LVHA order */
+a:link {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+a:visited {
+  color: purple;
+}
+
+a:hover {
+  color: #e34c26;
+  text-decoration: underline;
+}
+
+a:active {
+  color: green;
+}
